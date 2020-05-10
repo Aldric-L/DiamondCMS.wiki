@@ -2,7 +2,7 @@
 **Attention :** DiamondCMS utilise son propre outil pour initier une connexion avec les serveurs de jeu, l'addon Diamond-ServerLink. Vous devez vérifier sur la page d'accueil du CMS que ce dernier est bien installé.
 
 ## Prérequis
-Le système de lien avec le serveur a été pensé pour être le plus simple possible. Il ne requiert quasiment aucune manipulation sur les serveurs de jeu, et aucune installation de quelque logiciel qu'il soit sur ces derniers.
+Le système de lien avec le serveur a été pensé pour être le plus simple possible. Il ne requiert quasiment aucune manipulation sur les serveurs de jeu, et aucune installation de quelque logiciel que ce soit sur ces derniers.
 
 Toutefois, pour fonctionner, certains ports doivent être ouverts. En effet, les ports sont des interfaces permettant l'envoi de données entre différents serveurs. Une configuration particulière est donc nécessaire.
 

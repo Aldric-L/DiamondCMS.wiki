@@ -6,7 +6,7 @@ Le système de lien avec le serveur a été pensé pour être le plus simple pos
 
 Toutefois, pour fonctionner, certains ports doivent être ouverts. En effet, les ports sont des interfaces permettant l'envoi de données entre différents serveurs. Une configuration particulière est donc nécessaire.
 
-> Rappel : Il existe de manière de communiquer avec un serveur de jeu, la "Query" qui permet uniquement de réceptionner des informations non-confidentielles comme le nombre de joueurs, et le "RCon" qui permet l'envoi de commandes. Chaque mode de communication nécessite un port différent. Le RCon nécessite aussi la définition d'un mot de passe.
+> Rappel : Il existe deux manières de communiquer avec un serveur de jeu, la "Query" qui permet uniquement de réceptionner des informations non-confidentielles comme le nombre de joueurs, et le "RCon" qui permet l'envoi de commandes. Chaque mode de communication nécessite un port différent. Le RCon nécessite aussi la définition d'un mot de passe.
 
 ### Configuration des ports:
 Tout d'abord, vous devez connaître, voire définir, les ports qui seront utilisés. Pour cela, rendez-vous sur vos serveurs de jeu. Considérant l'impossibilité de documenter le processus pour chaque jeu, ce guide se limitera à Minecraft pour le moment.
@@ -24,15 +24,15 @@ Vous devez absolument noter ces différents ports.
 
 ### Ouverture des Ports:
 Les ports doivent être ouverts à la fois sur le serveur de jeu, **et sur le serveur hébergeant DiamondCMS.** Il est conseillé d'ouvrir les ports à la fois en TCP et UDP.
-Si vous utilisez un hébergement mutualise pour votre site internet, contactez le support de celui-ci pour qu'il vous ouvre les ports demandés. 
+Si vous utilisez un hébergement mutualisé pour votre site internet, contactez le support de celui-ci pour qu'il vous ouvre les ports demandés. Sinon, cherchez un guide adapté à votre système d'exploitation.
 
 ## Configuration sur DiamondCMS
 La configuration du lien avec le serveur se fait sur la page Configuration du CMS > Configuration générale. 
 Vous devez inscrire les informations qui ont été récupérées précédemment. N'oubliez pas d'activer le lien avec le serveur. 
 
 ### Vérification du lien
-Si tout est fonctionnel, vous devriez voir sur la page d'accueil du CMS, dans la section "Addons", le nom de votre serveur, suivi de son status "Connecté". 
+Si tout est fonctionnel, vous devriez voir sur la page d'accueil du CMS, dans la section "Addons", le nom de votre serveur, suivi de son statut "Connecté". 
 
 ## Erreurs fréquentes
 Cette opération est relativement compliquée, il est donc normal que des erreurs apparaissent régulièrement.
-Généralement, si l'erreur concerne la Query (CODE 400-400b-400c), c'est que vos réglages sont inexactes ou que vos ports ne sont pas configurés correctement. Reliez alors ce guide, et créez une issue si besoin.
+Généralement, si l'erreur concerne la Query (CODE 400-400b-400c), c'est que vos réglages sont inexactes ou que vos ports ne sont pas configurés correctement. Relisez alors ce guide, et créez une issue si besoin.

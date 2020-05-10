@@ -22,10 +22,10 @@ Il s'agit probablement d'une erreur de droits d'accès. Vérifiez les à partir 
 
 ### 130 et 131
 Le CMS intègre un système d'image qui permet de générer à partir de fichiers images, des images exploitables, c'est-à-dire redimensionnées et rognées si besoin.
-> Impossible de générer une image (Erreur de paramètres URL)
-Erreur dans le thème que vous utilisez
-> Impossible de générer une image (Impossible d'ouvrir le fichier)
 Le fichier image n'est pas accessible. Vérifiez les droits d'accès et le dossier views/uploads/img/
+Erreur dans le thème que vous utilisez
+> Impossible de générer une image (Erreur de paramètres URL)
+> Impossible de générer une image (Impossible d'ouvrir le fichier)
 
 ### 140, 150, 331a,b,c,d,e,f,g,h,i
 Ces erreurs sont liés à un oubli dans les formulaires envoyés lors de l'inscription ou la connexion par exemple. Dans l'ordre :

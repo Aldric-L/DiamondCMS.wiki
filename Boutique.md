@@ -47,6 +47,8 @@ Contrairement à DédiPass, vous devez paramétrer sur DiamondCMS, les offres qu
 **Lien avec PayPal :** Voici un excellent tutoriel pour obtenir vos informations PayPal : https://www.primfx.com/integrer-paypal-express-checkout-son-site-php-496/obtenir-des-credentials
 
 
+
+
  
 
 

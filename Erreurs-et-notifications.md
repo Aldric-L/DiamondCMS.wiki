@@ -1,5 +1,5 @@
 # Erreurs et notifications levées par DiamondCMS
-DiamondCMS est livré avec à la fois un système d'erreur centralisé et fiable, et un système de notifications. 
+DiamondCMS est livré avec à la fois un système d'erreurs centralisé et fiable, et un système de notifications. 
 
 ## Les notifications
 DiamondCMS envoie une notification lorsqu'une action importante est effectuée par rapport à un membre, ou par rapport au site internet. 

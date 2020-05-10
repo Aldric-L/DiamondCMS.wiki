@@ -28,7 +28,7 @@ DédiPass est le service le plus simple à configurer, mais aussi le moins rému
 
 Sur DiamondCMS, vous devez simplement ajouter votre clé publique, et votre clé privée. Vous n'avez pas à configurer les offres, puisque ceci se fait sur le site de dédipass.
 
-![](https://aldric-l.github.io/DiamondCMS/files/wiki/ddp2.png)
+![](https://aldric-l.github.io/DiamondCMS/files/wiki/ddp2.PNG)
 
 **Sur le site de DédiPass :**
 Sur la page "Configuration", les champs "URL d'installation", "URL de redirection" et "Nom de la monnaie virtuelle" doivent être remplis comme suit :
@@ -39,7 +39,7 @@ Sur la page "Configuration", les champs "URL d'installation", "URL de redirectio
 
 Après avoir défini vos offres, vous accédez à la page "Installation" (voir photo 2). Sur celle-ci récupérez votre clé publique et privée et enregistrez-la sur DiamondCMS.
 
-![](https://aldric-l.github.io/DiamondCMS/files/wiki/ddp.png)
+![](https://aldric-l.github.io/DiamondCMS/files/wiki/ddp.PNG)
 
 Vous pouvez alors utiliser le code de test que DédiPass vous a configuré. Attention, pour des raisons de sécurité, celui-ci ne permet d'obtenir qu'un seul token.
 

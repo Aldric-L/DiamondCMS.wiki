@@ -16,5 +16,5 @@ Vous pouvez créer autant de rôles que vous souhaitez. Ces rôles ne sont en fa
 Il est fortement déconseillé de supprimer des rôles. En effet, il est bien mieux d'ajouter des rôles et d'en laisser inutilisés pour éviter que des joueurs occupent un rôle que vous auriez supprimé. Si cela venait à survenir, le CMS produirait des comportements indéterminés. 
 DiamondCMS est aussi livré avec des rôles prédéfinis qui sont supprimables -sauf pour celui nommé "Membre".
 
-#Gestion des utilisateurs
+## Gestion des utilisateurs
 Les rôles dont le niveau est supérieur ou égal à 4 peuvent modifier les informations des utilisateurs dont le niveau est strictement inférieur au leur. Il peuvent alors bannir, modifier le nombre d'unités de monnaie virtuelle, ou modifier le rôle de l'utilisateur.

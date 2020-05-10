@@ -47,7 +47,7 @@ Ces erreurs sont liées au système de vote.
 > Vous ne pouvez voter qu'une fois par jour !
 
 ### 332 et 333
-Ces erreurs sont liés à des problèmes dans l'installation et la connexion
+Ces erreurs sont liées à des problèmes dans l'installation et la connexion
 > Aucun compte ne correspond.
 > Votre pseudo ou votre email ou votre ip sont déjà utilisés dans un autre compte !
 

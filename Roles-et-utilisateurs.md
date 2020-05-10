@@ -17,4 +17,4 @@ Il est fortement déconseillé de supprimer des rôles. En effet, il est bien mi
 DiamondCMS est aussi livré avec des rôles prédéfinis qui sont supprimables -sauf pour celui nommé "Membre".
 
 ## Gestion des utilisateurs
-Les rôles dont le niveau est supérieur ou égal à 4 peuvent modifier les informations des utilisateurs dont le niveau est strictement inférieur au leur. Il peuvent alors bannir, modifier le nombre d'unités de monnaie virtuelle, ou modifier le rôle de l'utilisateur.
+Les rôles dont le niveau est supérieur ou égal à 4 peuvent modifier les informations des utilisateurs dont le niveau est strictement inférieur au leur. Ils peuvent alors bannir, modifier le nombre d'unités de monnaie virtuelle, ou modifier le rôle de l'utilisateur.

@@ -40,7 +40,7 @@ Cette étape consiste en la création du compte DiamondMaster qui dispose de tou
 Pour passer à l'étape suivante, vous devez au préalable avoir enregistré votre compte via le formulaire.
 
 ### Etape 4:
-Cette dernière étape a pour but d'enregistrer les premières informations de configurations pour votre site. Ces dernières sont toutes modifiables par la suite. 
+Cette dernière étape a pour but d'enregistrer les premières informations de configuration pour votre site. Ces dernières sont toutes modifiables par la suite. 
 
 Attention: le champ "Protocol" n'est pas esthétique. Il est très important. Si vous utilisez le https, il est essentiel de l'inscrire ici. 
 

@@ -22,7 +22,7 @@ Vous devez au minimum mettre en 666 ou 777 les dossiers suivant :
 
 Pour cela, si vous utilisez FileZilla, effectuez un clique droit sur le dossier, choisissez "Modifier les droits d'accès" et remplissez la fenêtre comme suit :
 
-![](https://aldric-l.github.io/DiamondCMS/files/wiki/filezilla.png)
+![](https://aldric-l.github.io/DiamondCMS/files/wiki/filezilla.PNG)
 
 Normalement, vous devriez pouvoir passer à l'étape suivante. Toute autre erreur est expliquée par l'installateur lorsqu'elle survient. 
 

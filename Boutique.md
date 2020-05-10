@@ -1,5 +1,5 @@
 # Gestion de la boutique
-Fonctionnalité extrêmement sensible, cette dernière doit être paramétrer avec précaution. Ses réglages ne sont modifiables que par les membres ayant le rôle diamond_master, ou disposant d'un niveau d'autorisation équivalent. 
+Fonctionnalité extrêmement sensible, cette dernière doit être paramétrée avec précaution. Ses réglages ne sont modifiables que par les membres ayant le rôle diamond_master, ou disposant d'un niveau d'autorisation équivalent. 
 
 ## Configuration générale
 La boutique de DiamondCMS est conçue selon un système de monnaie virtuelle, échangeable contre des articles. Vous pouvez en modifier le nom, et définir la monnaie -réelle- que vous acceptez en échange. Attention, vos prix en monnaie virtuelle doivent être en toutes taxes comprises.

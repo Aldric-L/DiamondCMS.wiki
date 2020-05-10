@@ -35,4 +35,4 @@ Si tout est fonctionnel, vous devriez voir sur la page d'accueil du CMS, dans la
 
 ## Erreurs fréquentes
 Cette opération est relativement compliquée, il est donc normal que des erreurs apparaissent régulièrement.
-Généralement, si l'erreur concerne la Query (CODE 400-400b-400c), c'est que vos réglages sont inexactes ou que vos ports ne sont pas configurés correctement. Relisez alors ce guide, et créez une issue si besoin.
+Généralement, si l'erreur concerne la Query (CODE 400-400b-400c), c'est que vos réglages sont inexacts ou que vos ports ne sont pas configurés correctement. Relisez alors ce guide, et créez une issue si besoin.

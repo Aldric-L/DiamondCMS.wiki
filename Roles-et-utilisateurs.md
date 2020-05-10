@@ -4,7 +4,7 @@ DiamondCMS gère les utilisateurs à partir d'un système de rôles. En effet, �
 _Ce système est encore en béta._
 
 ## Gestion des rôles
-Vous pouvez créer autant de rôles que vous souhaitez. Ces rôles ne sont en fait que des "Titres", les autorisations qui leurs sont associées ne sont pas modifiables. En effet, lorsque vous créez un "rôles" vous choisissez le niveau d'autorisation dont il dispose. 
+Vous pouvez créer autant de rôles que vous souhaitez. Ces rôles ne sont en fait que des "Titres", les autorisations qui leur sont associées ne sont pas modifiables. En effet, lorsque vous créez un "rôles" vous choisissez le niveau d'autorisation dont il dispose. 
 * 0 : Il s'agit d'un simple utilisateur
 * 1 : Ce niveau est purement honorifique, il n'accorde aucune autorisation, mais le CMS affichera le rôle de l'utilisateur devant son pseudo à chacune de ses interventions.
 * 2 : Ce niveau accorde simplement la possibilité de gérer les tickets support ouverts par les utilisateurs.

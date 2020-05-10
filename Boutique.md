@@ -40,4 +40,13 @@ Après avoir défini vos offres, vous accédez à la page "Installation" (voir p
 
 Vous pouvez alors utiliser le code de test que DédiPass vous a configuré. Attention, pour des raisons de sécurité, celui-ci ne permet d'obtenir qu'un seul token.
 
+### Configuration de PayPal
+Contrairement à DédiPass, vous devez paramétrer sur DiamondCMS, les offres que vous proposez (exemple : 1 unité de monnaie virtuelle en échange de 2 euros). Après cette étape effectuée, vous devez relier DiamondCMS avec votre compte PayPal.
+
+
+**Lien avec PayPal :** Voici un excellent tutoriel pour obtenir vos informations PayPal : https://www.primfx.com/integrer-paypal-express-checkout-son-site-php-496/obtenir-des-credentials
+
+
+ 
+
 

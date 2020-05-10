@@ -1,0 +1,38 @@
+# Comment lier votre site internet avec vos serveurs de jeu ?
+**Attention:** DiamondCMS utilise son propre outil pour initier une connexion avec les serveurs de jeu, l'addon Diamond-ServerLink. Vous devez vérifier sur la page d'accueil du CMS que ce dernier est bien installé.
+
+## Prérequis
+Le système de lien avec le serveur a été pensé pour être le plus simple possible. Il ne requiert quasiment aucune manipulation sur les serveurs de jeu, et aucune installation de quelque logiciel qu'il soit sur ces derniers.
+
+Toutefois, pour fonctionner, certains ports doivent être ouverts. En effet, les ports sont des interfaces permettant l'envoi de données entre différents serveurs. Une configuration particulière est donc nécessaire.
+
+> Rappel : Il existe de manière de communiquer avec un serveur de jeu, la "Query" qui permet uniquement de réceptionner des informations non-confidentielles comme le nombre de joueurs, et le "RCon" qui permet l'envoi de commandes. Chaque mode de communication nécessite un port différent. Le RCon nécessite aussi la définition d'un mot de passe.
+
+### Configuration des ports:
+Tout d'abord, vous devez connaître, voire définir, les ports qui seront utilisés. Pour cela, rendez-vous sur vos serveurs de jeu. Considérant l'impossibilité de documenter le processus pour chaque jeu, ce guide se limitera à Minecraft pour le moment.
+
+Sur Minecraft, la définition des ports se fait dans le fichier server.properties. Voici les lignes qui nous intéressent :
+`
+    query.port=25565
+    rcon.port=25575       
+    enable-rcon=true      
+    enable-query=true
+    rcon.password=VotreMotDePasse     
+`
+
+Vous devez absolument noter ces différents ports.
+
+### Ouverture des Ports:
+Les ports doivent être ouverts à la fois sur le serveur de jeu, **et sur le serveur hébergeant DiamondCMS.** Il est conseillé d'ouvrir les ports à la fois en TCP et UDP.
+Si vous utilisez un hébergement mutualise pour votre site internet, contactez le support de celui-ci pour qu'il vous ouvre les ports demandés. 
+
+## Configuration sur DiamondCMS
+La configuration du lien avec le serveur se fait sur la page Configuration du CMS > Configuration générale. 
+Vous devez inscrire les informations qui ont été récupérées précédemment. N'oubliez pas d'activer le lien avec le serveur. 
+
+### Vérification du lien
+Si tout est fonctionnel, vous devriez voir sur la page d'accueil du CMS, dans la section "Addons", le nom de votre serveur, suivi de son status "Connecté". 
+
+## Erreurs fréquentes
+Cette opération est relativement compliquée, il est donc normal que des erreurs apparaissent régulièrement.
+Généralement, si l'erreur concerne la Query (CODE 400-400b-400c), c'est que vos réglages sont inexactes ou que vos ports ne sont pas configurés correctement. Reliez alors ce guide, et créez une issue si besoin.

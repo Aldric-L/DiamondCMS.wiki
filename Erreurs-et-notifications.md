@@ -17,7 +17,7 @@ Si le système de notifications peut parfois dysfonctionner, toutes les notifica
 DiamondCMS a été conçu pour être le plus facilement dépannable. De ce fait, il existe de nombreux codes d'erreur pour permettre de bien cerner les problèmes qui peuvent survenir. Ce guide tente ainsi d'apporter une explication à chaque code erreur. 
 
 ### 111
-Il s'agit probablement d'une erreur de droits d'accès. Vérifiez les à partir du guide d'installation
+Il s'agit probablement d'une erreur de droits d'accès. Vérifiez-les à partir du guide d'installation
 > Impossible d’accéder aux dossiers et fichiers de DiamondCMS.
 
 ### 130 et 131

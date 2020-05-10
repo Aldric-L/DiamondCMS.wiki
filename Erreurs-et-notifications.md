@@ -28,7 +28,7 @@ Erreur dans le thème que vous utilisez
 > Impossible de générer une image (Impossible d'ouvrir le fichier)
 
 ### 140, 150, 331a,b,c,d,e,f,g,h,i
-Ces erreurs sont liés à un oubli dans les formulaires envoyés lors de l'inscription ou la connexion par exemple. Dans l'ordre :
+Ces erreurs sont liées à un oubli dans les formulaires envoyés lors de l'inscription ou la connexion par exemple. Dans l'ordre :
 > Un formulaire doit être rempli entièrement avant d'être renvoyé.
 > Ce nom est déjà utilisé.
 > Vous devez préciser un pseudo pour vous inscrire !

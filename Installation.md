@@ -24,7 +24,7 @@ Pour cela, si vous utilisez FileZilla, effectuez un clique droit sur le dossier,
 
 ![](https://aldric-l.github.io/DiamondCMS/files/wiki/filezilla.PNG)
 
-Normalement, vous devriez pouvoir passer à l'étape suivante. Toute autre erreur est expliquée par l'installateur lorsqu'elle survient. 
+Normalement, vous devriez pouvoir passer à l'étape suivante. Tout autre erreur est expliquée par l'installateur lorsqu'elle survient. 
 
 ### Etape 1:
 Vous devez accepter les licences et CGU : DiamondCMS est un projet gratuit et Open Sources, ne l'oubliez pas !

@@ -42,6 +42,6 @@ Pour passer à l'étape suivante, vous devez au préalable avoir enregistré vot
 ### Etape 4:
 Cette dernière étape a pour but d'enregistrer les premières informations de configuration pour votre site. Ces dernières sont toutes modifiables par la suite. 
 
-Attention: le champ "Protocol" n'est pas esthétique. Il est très important. Si vous utilisez le https, il est essentiel de l'inscrire ici. 
+_Attention: le champ "Protocol" n'est pas esthétique. Il est très important. Si vous utilisez le https, il est essentiel de l'inscrire ici. (Déprécié depuis la 1.1 Build B._
 
 **C'est ainsi que l'installation s'achève.** Toutefois, tout reste à configurer, notamment la liaison site-serveur.

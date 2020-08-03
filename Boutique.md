@@ -2,7 +2,7 @@
 Fonctionnalité extrêmement sensible, cette dernière doit être paramétrée avec précaution. Ses réglages ne sont modifiables que par les membres ayant le rôle diamond_master, ou disposant d'un niveau d'autorisation équivalent. 
 
 ## Configuration générale
-La boutique de DiamondCMS est conçue selon un système de monnaie virtuelle, échangeable contre des articles. Vous pouvez en modifier le nom, et définir la monnaie -réelle- que vous acceptez en échange. Attention, vos prix en monnaie virtuelle doivent être en toutes taxes comprises.
+La boutique de DiamondCMS est conçue selon un système de monnaie virtuelle, échangeable contre des articles. Vous pouvez en modifier le nom, et définir la monnaie -réelle- que vous acceptez en échange. **Attention, vos prix en monnaie virtuelle doivent être en toutes taxes comprises.**
 
 
 Les articles sont classés dans la boutique en fonction de catégories que vous pouvez créer. 
@@ -11,10 +11,16 @@ Les articles sont classés dans la boutique en fonction de catégories que vous 
 **Avant d'ajouter un article, vous devez obligatoirement avoir créé une catégorie.** L'ajout d'un article est une tâche assez simple, qui peut toutefois se compliquer si vous souhaitez que l'achat de l'article ait une conséquence sur un serveur de jeu.
 
 
-En effet, si vous disposez de Diamond-ServerLink et que vous l'avez configuré correctement, vous pouvez faire exécuter une commande sur vos serveurs. Pour cela vous devez cocher la case, "Exécuter une commande sur ce serveur", et remplir le formulaire qui suit. Si vous ne souhaitez pas inscrire de commande, décochez la case, et laissez le terme "null" dans le champ "Commande à exécuter". _Il est vivement conseillé d'effectuer des tests pour vérifier le bon fonctionnement de votre configuration._
+> En effet, si vous disposez de Diamond-ServerLink et que vous l'avez configuré correctement, vous pouvez faire exécuter une commande sur vos serveurs. Pour cela vous devez cocher la case, "Exécuter une commande sur ce serveur", et remplir le formulaire qui suit. Si vous ne souhaitez pas inscrire de commande, décochez la case, et laissez le terme "null" dans le champ "Commande à exécuter". _Il est vivement conseillé d'effectuer des tests pour vérifier le bon fonctionnement de votre configuration._
+
+**Depuis la 1.1 :** Ce système a été modifié. Désormais, vous pouvez créer autant de tâches que vous voulez sur un même article. Chaque tâche correspond à une action à effectuer en interne pour que l'article soit livré au client (envoyer un colis, exécuter une commande sur un serveur). Vous pouvez créer des tâches manuelles (vous serez alors averti que vous devez intervenir pour livrer la commande du client), ou des tâches automatiques si vous disposez de l'addon DiamondServerLink. _Dans ce dernier cas, il est vivement conseillé d'effectuer des tests pour vérifier le bon fonctionnement de votre configuration._
 
 ### Fonctionnement de l'exécution des commandes lorsqu'un article est acheté
-DiamondCMS fonctionne selon un système de tâches à exécuter. En effet, lorsqu'un achat est réalisé, une interface sécurisée est créée, vers laquelle l'acheteur est redirigé. Après un bref message de remerciement, celui-ci peut alors appuyer sur un bouton, renseigner son pseudo en ligne, et faire exécuter chaque commande que vous avez paramétrée auparavant. De ce fait, il peut choisir de recevoir son dû plusieurs heures, voire jours, après avoir payé. 
+DiamondCMS fonctionne selon un système de tâches à exécuter. En effet, lorsqu'un achat est réalisé, une interface sécurisée est créée, vers laquelle l'acheteur est redirigé. Après un bref message de remerciement, celui-ci peut alors appuyer sur un bouton, renseigner son pseudo en ligne, et faire exécuter chaque commande que vous avez paramétrée auparavant. De ce fait, il peut choisir de recevoir son dû plusieurs heures, voire jours, après avoir payé.
+
+**Depuis la 1.1 :** Si une tâche manuelle est associée à son article, cette page explique à l'acheteur qu'il doit attendre qu'un administrateur face le nécessaire pour lui livrer sa commande. Cette page le prévient aussi lorsque la commande a été livrée avec succès.
+
+Désormais, vous pouvez aussi suspendre une ou plusieurs tâches manuellement (en cas de défaut de payement par exemple).
 
 
 Sur votre interface admin, vous pouvez, sur la page "Tâches et commandes", voir les tâches, c'est-à-dire les commandes à effectuer sur le serveur, qui doivent être effectuées ou qui l'ont déjà été, et les commandes, c'est-à-dire les achats de produits avec de la monnaie virtuelle. 
@@ -45,7 +51,7 @@ Vous pouvez alors utiliser le code de test que DédiPass vous a configuré. Atte
 
 ### Configuration de PayPal
 Contrairement à DédiPass, vous devez paramétrer sur DiamondCMS, les offres que vous proposez (exemple : 1 unité de monnaie virtuelle en échange de 2 euros). Après cette étape effectuée, vous devez relier DiamondCMS avec votre compte PayPal.
-
+**Attention, vous devez disposer d'un compte paypal professionnel pour pouvoir le relier à DiamondCMS.**
 
 **Lien avec PayPal :** Voici un excellent tutoriel pour obtenir vos informations PayPal : https://www.primfx.com/integrer-paypal-express-checkout-son-site-php-496/obtenir-des-credentials
 

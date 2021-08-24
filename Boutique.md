@@ -1,6 +1,9 @@
 # Gestion de la boutique
 Fonctionnalité extrêmement sensible, cette dernière doit être paramétrée avec précaution. Ses réglages ne sont modifiables que par les membres ayant le rôle diamond_master, ou disposant d'un niveau d'autorisation équivalent. 
 
+## Changer de système de boutique
+Depuis la 1.1 build F, vous pouvez utiliser une boutique externe au CMS. Pour cela, vous devez installer votre nouvelle boutique dans le dossier "ext" à la racine du site. Copiez-collez le lien, et ajoutez le à la config. Normalement tout fonctionne normalement ! Nota Bene : il est évidemment obligatoire de désactiver au préalable la boutique par défaut pour pouvoir ensuite activer une boutique externe. 
+
 ## Configuration générale
 La boutique de DiamondCMS est conçue selon un système de monnaie virtuelle, échangeable contre des articles. Vous pouvez en modifier le nom, et définir la monnaie -réelle- que vous acceptez en échange. **Attention, vos prix en monnaie virtuelle doivent être en toutes taxes comprises.**
 

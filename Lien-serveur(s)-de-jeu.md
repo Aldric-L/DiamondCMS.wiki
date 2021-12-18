@@ -38,6 +38,7 @@ Vous devez inscrire les informations qui ont été récupérées précédemment.
 
 ### Vérification du lien
 Si tout est fonctionnel, vous devriez voir sur la page d'accueil du CMS, dans la section "Addons", le nom de votre serveur, suivi de son statut "Connecté". 
+Vous pouvez tester le lien Rcon en envoyant des commandes sur la page d'accueil du panel admin. Notez que cette fonctionnalité n'est autorisée que pour le grade DiamondMaster ou équivalent.
 
 ## Erreurs fréquentes
 Cette opération est relativement compliquée, il est donc normal que des erreurs apparaissent régulièrement.

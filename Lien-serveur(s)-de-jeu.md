@@ -20,7 +20,13 @@ Sur Minecraft, la définition des ports se fait dans le fichier server.propertie
     rcon.password=VotreMotDePasse     
 `
 
-Vous devez absolument noter ces différents ports.
+Sur Garry's Mod, les ports "standards" sur les hébergements dédiés sont 27015 pour la query et le rcon. Il se peut toutefois que ceux-ci diffèrent chez vous. Nous vous invitons donc à faire des recherches de votre côté (notamment auprès de votre hébergeur) pour connaître vos spécificités. Le rcon et le mot de passe Rcon se trouvent dans le fichier server.cfg (steamapps\common\GarrysModDS\garrysmod\cfg\server.cfg): 
+`
+    rcon_password ""
+`
+
+Vous devez absolument noter les différents ports et le mot de passe rcon. 
+NB : Il n'est pas nécessaire réussir à connecter le rcon pour utiliser la query (c'est-à-dire pour récupérer les informations du serveur sans envoyer de commandes).
 
 ### Ouverture des Ports :
 Les ports doivent être ouverts à la fois sur le serveur de jeu, **et sur le serveur hébergeant DiamondCMS.** Il est conseillé d'ouvrir les ports à la fois en TCP et UDP.

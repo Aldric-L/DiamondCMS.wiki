@@ -5,7 +5,7 @@ DiamondCMS a été conçu comme étant le moins exigent possible. Toutefois, Dia
 * Une base de données MySQL
 * Un serveur WEB avec des droits d'accès 666 ou 777
 * Un serveur WEB qui autorise la réécriture d'URL (les fichiers .htaccess)
-* Un serveur WEB avec une version de PHP récente (>5.6 minimum, >7 recommandée)
+* Un serveur WEB avec une version de PHP récente (>7.4 minimum)
 * Un serveur WEB dont vous pouvez ouvrir certains ports (si vous voulez mettre en place un lien avec un serveur de jeu)
 
 ***

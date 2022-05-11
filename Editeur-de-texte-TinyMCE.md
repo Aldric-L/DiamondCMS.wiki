@@ -12,7 +12,7 @@ Rendez-vous sur "Dashboard" et copiez votre API Key.
 ## Etape 3 : Ajoutez votre domaine
 Rendez-vous sur l'onglet "Approved Domains". Renseignez votre domaine et appuyez sur add. Par précaution, il est conseillé d'ajouter votre domaine une fois sans le sous domaine www, une fois avec, et surtout en ne mettant pas "http" ou "https" devant. 
 
-## Etape 4 : Renseignez ces information sur le CMS
+## Etape 4 : Renseignez ces informations sur le CMS
 Rendez-vous sur votre Panel Admin, rubrique configuration générale et ajoutez votre API Key comme indiqué.
 ![](https://aldric-l.github.io/DiamondCMS/files/wiki/tiny2.png)
 Vous avez terminé !

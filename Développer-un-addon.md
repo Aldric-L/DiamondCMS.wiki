@@ -16,21 +16,26 @@ Dernier propos préliminaire : ne jamais prendre exemple sur Diamond-ServerLink.
 ## Structure de l'addon
 Un addon correspond à un dossier situé dans le dossier /addons/. Le nom du dossier doit être le nom de l'addon. Dans chaque dossier d'addon doit se trouver au moins un fichier `init.php` qui sera appelé à l'initialisation de chaque page. Il permet d'inclure toutes les ressources de l'addon et de déclarer les pages. 
 
+L'addon respecte une structure MVC : les pages de l'addons sont accessibles par l'URL `http://votresite/NOM DE L'ADDON/NOM DE LA PAGE/` qui pointe vers le fichier situé en `/addons/VOTRE ADDON/controllers/NOM DE LA PAGE.php` . L'arborescence doit donc ressembler à minima à : 
+/addons/VOTRE ADDON/
+>controllers/
+>models/
+>views/
+>init.php
+
 ## Le fameux init.php
 Ce fichier est appelé à chaque initialisation de page. Il n'est évidemment pas appelé si l'addon est désactivé (un fichier `disabled.dcms` est ajouté à la racine du dossier de l'addon). 
 ### Gérer l'installation 
 Si votre addon nécessite une installation (à cause d'une config par exemple), elle doit être prévue dans l'`init.php`. Veuillez noter que ce code sera exécuté à CHAQUE PAGE : ne surchargez donc pas d'instructions inutiles ou de vérifications à rallonges qui ne feraient que donner une image de lenteur au site visité.
 
-** Exemple : D-Serverlink : **
+**Exemple : D-Serverlink :**
 
-** init.php : **
+**init.php :**
 
-` require_once(ROOT . 'addons/Diamond-ServerLink/configmanager.php');
+`require_once(ROOT . 'addons/Diamond-ServerLink/configmanager.php');
+$cm = new DServerLink\ConfigManager();`
 
-$cm = new DServerLink\ConfigManager(); `
-
-** configmanager.php : **
-    private $configHasChanged = false;
+**configmanager.php :**
 
     public function __construct(){
         if (!file_exists(ROOT . 'config/serveurs.ini')){
@@ -43,9 +48,19 @@ $cm = new DServerLink\ConfigManager(); `
 
     public function getConfig(){
         return parse_ini_file(ROOT . "config/serveurs.ini", true);
-    } }
+    } 
 
+L'addon cherche donc à créer un fichier config à partir de la template qu'il stocke en `install_files/`
 
 ### Ajouter ses sources
+Aucune fonction particulière n'est imposée, mais nous vous recommandons très très vivement d'utiliser un namespace PHP pour ne pas créer de conflits avec d'autres addons ou pages du CMS.
+
 ### Ajouter des pages en Panel Admin
+
+**Apprenons par l'exemple de DServerLink**
+![image](https://user-images.githubusercontent.com/64732248/185643224-64e1298d-3aa4-4390-aa38-6b01001ad8da.png)
+
+Ces lignes créent un menu déroulant. Chaque lien est de la forme :
+`array("Icone font awesome", "Nom d'affichage", "Lien" OU array pour menu déroulant, Niveau d'autorisation minimal pour accéder à la page);`
+
 ### Ajouter des pages

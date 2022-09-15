@@ -33,6 +33,7 @@ Vous devez accepter les licences et CGU : DiamondCMS est un projet gratuit et Op
 Cette étape est extrêmement classique : vous devez entrer vos informations de connexion à votre base de données MySQL. Ces dernières sont généralement fournies par votre hébergeur. 
 
 Pour le port, si vous ne savez pas, laissez 3306.
+Si vous souhaitez utiliser une IPV6, indiquez l'IPVP6 du serveur entre crochets. 
 Pour procéder à l'installation, vous devez commencer par "Tester la connexion". Si le test fonctionne, le bouton d'installation se déverrouille automatiquement. Appuyez alors dessus pour lancer l'installation de la base de données. Une fois cette action terminée avec succès, le bouton pour passer à l'étape suivante est déverrouillé automatiquement. 
 
 ### Etape 3:

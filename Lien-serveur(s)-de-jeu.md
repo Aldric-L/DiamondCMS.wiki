@@ -1,7 +1,7 @@
 # Comment lier votre site internet avec vos serveurs de jeu ?
 **Attention :** DiamondCMS utilise son propre outil pour initier une connexion avec les serveurs de jeu, l'addon Diamond-ServerLink. Vous devez vérifier sur la page d'accueil du CMS que ce dernier est bien installé.
 
-** A partir de la 2.0, il est désormais possible d'utiliser JSONAPI avec DiamondCMS.** Les versions précédentes ne sont pas compatibles.
+**A partir de la 2.0, il est désormais possible d'utiliser JSONAPI avec DiamondCMS.** Les versions précédentes ne sont pas compatibles.
 
 # Avec JSONAPI (Minecraft)
 Il vous faudra avoir installé Forge et JsonAPI reloaded sur votre serveur de jeu Bukkit ou Spigot. Une fois ceux-ci installés, RDV sur la config de JSONAPI : 

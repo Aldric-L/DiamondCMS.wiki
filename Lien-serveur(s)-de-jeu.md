@@ -9,7 +9,8 @@ Il vous faudra avoir installé Forge et JsonAPI reloaded sur votre serveur de je
 * dans le fichier users.yml, ajoutez un utilisateur pour faire le lien avec le CMS, comme suit : 
 
 
-` users:
+` 
+users:
     - username: Diamond-ServerLink
       password: <choisissez celui que vous voulez>
       logging: true

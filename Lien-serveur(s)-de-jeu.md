@@ -7,12 +7,13 @@
 Il vous faudra avoir installé Forge et JsonAPI reloaded sur votre serveur de jeu Bukkit ou Spigot. Une fois ceux-ci installés, RDV sur la config de JSONAPI : 
 * dans le fichier config.yml, récupérez la valeur du champ "port" (généralement à 20059)
 * dans le fichier users.yml, ajoutez un utilisateur pour faire le lien avec le CMS, comme suit : 
-
-` - username: Diamond-ServerLink
-   password: <choisissez celui que vous voulez>
-   logging: true
-   groups:
-   - full_control `
+`
+    - username: Diamond-ServerLink
+      password: <choisissez celui que vous voulez>
+      logging: true
+      groups:
+        - full_control    
+`
 
 Notez bien qu'il est impératif que l'utilisateur ait ce nom d'utilisateur (celui n'est pas modifiable dans la config du CMS). Pensez aussi à régler le salt à DiamondSALT sur les anciennes versions de JSONAPI.
 
